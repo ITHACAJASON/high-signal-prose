@@ -1,0 +1,56 @@
+{
+  "profiles": {
+    "voiceover": {
+      "description": "Spoken video/podcast commentary scripts optimized for teleprompter cadence and zero written bureaucracy",
+      "zh_avg_sent": 26,
+      "zh_max_sent": 44,
+      "zh_de_ratio": 0.036,
+      "en_avg_sent": 15,
+      "en_max_sent": 25,
+      "passive_exempt": false,
+      "bluf_exempt": false,
+      "bullet_ratio_cap": 0.1,
+      "forbid_tables": true,
+      "vague_severity": "WARN",
+      "keywords": [
+        "口播",
+        "逐字稿",
+        "视频脚本",
+        "期视频",
+        "讲稿",
+        "提词器",
+        "voiceover",
+        "teleprompter",
+        "video script",
+        "podcast script"
+      ]
+    },
+    "postmortem": {
+      "description": "Engineering incident postmortems and security root-cause analyses",
+      "zh_avg_sent": 36,
+      "zh_max_sent": 64,
+      "zh_de_ratio": 0.045,
+      "en_avg_sent": 21,
+      "en_max_sent": 34,
+      "passive_exempt": true,
+      "bluf_exempt": true,
+      "bullet_ratio_cap": null,
+      "forbid_tables": false,
+      "vague_severity": "ERROR",
+      "keywords": [
+        "故障复盘",
+        "事故复盘",
+        "根因分析",
+        "时间线",
+        "回滚",
+        "告警阈值",
+        "postmortem",
+        "root cause",
+        "incident timeline",
+        "mttr",
+        "sev1",
+        "sev2"
+      ]
+    }
+  }
+}
